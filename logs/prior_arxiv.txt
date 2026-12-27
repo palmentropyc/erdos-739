@@ -1,0 +1,26 @@
+## arXiv cat:math.LO AND abs:"chromatic number" AND abs:subgraph
+   2026-01-27 s/2601.19045v2 | Borel Homomorphisms from Forests to Kneser Graphs
+   2023-12-04 s/2312.01828v1 | Hajnal--Máté graphs, Cohen reals, and disjoint type guessing
+   2023-10-11 s/2310.07893v3 | Borel line graphs
+   2021-03-25 s/2103.13931v1 | Infinite Stable Graphs With Large Chromatic Number II
+   2019-11-01 s/1911.00434v3 | Chromatic number of the product of graphs, graph homomorphisms, Antichains and cofinal subsets of posets without AC
+   2019-05-02 s/1905.00782v3 | Uncountable dichromatic number without short directed cycles
+   2019-02-21 s/1902.08177v2 | On the growth rate of chromatic numbers of finite subgraphs
+   2017-10-13 s/1710.05079v3 | A complexity problem for Borel graphs
+   2014-09-09 bs/1409.2922v1 | Trees, ladders and graphs
+   2013-02-14 bs/1302.3431v2 | More on Compactness of Chromatic Numbers
+   2012-05-01 bs/1205.0064v2 | On incompactness for chromatic number of graphs
+   2002-12-04 math/0212064v1 | Finite subgraphs of uncountably chromatic graphs
+## arXiv cat:math.LO AND abs:"chromatic numbers" AND abs:"continuum hypothesis"
+## arXiv abs:"uncountable chromatic number"
+   2024-03-17 s/2403.11223v1 | Obligatory hypergraphs
+   2021-03-03 s/2103.02757v2 | Coloring the distance graph in three dimensions
+   2019-05-02 s/1905.00782v3 | Uncountable dichromatic number without short directed cycles
+   2019-02-21 s/1902.08177v2 | On the growth rate of chromatic numbers of finite subgraphs
+   2016-08-24 s/1608.06981v3 | Orientations of graphs with uncountable chromatic number
+## arXiv abs:Galvin AND abs:"chromatic number"
+   2025-07-22 s/2507.16301v3 | Automorphism groups and Distinguishing Colorings of Central and Middle Graphs
+   2024-07-11 s/2407.08796v1 | The list chromatic number of the intersection of two generalized partition matroids
+   2022-07-25 s/2207.11868v2 | A Short Proof that the List Packing Number of any Graph is Well Defined
+   2020-03-13 s/2003.06329v1 | Ramsey upper density of infinite graphs
+   2013-08-31 bs/1309.0124v1 | Asymptotic normality of some graph sequences

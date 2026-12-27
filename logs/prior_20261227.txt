@@ -1,0 +1,108 @@
+## Erdős Problem 1175
+ DataCite 10
+   2026-12-01 10.5281/zenodo.24731820 | Erdős Problem 1175 Holds With λ=κ at Singular Strong Limits Under Lexicographic Rank Restrictions: Erdős Problem 1175 at singular strong limits: a sim | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731821 | Erdős Problem 1175 Holds With λ=κ at Singular Strong Limits Under Lexicographic Rank Restrictions: Erdős Problem 1175 at singular strong limits: a sim | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731692 | Erdős Problem 1175 Holds Under Decreasing-Clique Rank, Vertex Overlap, and Beth Bounds: Erdős Problem 1175: Triangle-Free Subgraphs from Local Clique- | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731693 | Erdős Problem 1175 Holds Under Decreasing-Clique Rank, Vertex Overlap, and Beth Bounds: Erdős Problem 1175: Triangle-Free Subgraphs from Local Clique- | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731672 | Erdős Problem 1175 Holds With μ(κ)=κ Under the Stated Completion and Rank Bounds: Erdős Problem 1175: Triangle-free subgraphs under sparse clique comp | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731673 | Erdős Problem 1175 Holds With μ(κ)=κ Under the Stated Completion and Rank Bounds: Erdős Problem 1175: Triangle-free subgraphs under sparse clique comp | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715715 | Erdős Problem 1175: Small Bounded-Rank Families Admit Simultaneous Triangle-Free Extraction at Singular Strong Limits: Erdős Problem 1175: Simultaneou | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715714 | Erdős Problem 1175: Small Bounded-Rank Families Admit Simultaneous Triangle-Free Extraction at Singular Strong Limits: Erdős Problem 1175: Simultaneou | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715711 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715710 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   OA 2026-12-25 https://doi.org/10.5281/zenodo.25616351 | Discrepancy of Complete Flags for Subsets and Cyclic Arcs in GF(q^k)^×: Projective Collapse, Zero-Discrepancy Horizons, and Hamilton Apportionment
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25580053 | Discrepancy of Complete Flags for Subsets and Cyclic Arcs in GF(2^k)×
+   OA 2026-12-22 https://doi.org/10.48550/arxiv.2612.36759 | The solution to Ul'yanov's problem on rearrangements of Fourier series
+   OA 2026-12-19 https://doi.org/10.3390/e28121421 | Belief Entropy-Guided Selective Fusion for Evidential Network Reconstruction
+   OA 2026-12-18 https://doi.org/10.3390/e28121414 | Structural Post-Shrinkage for Regularized Graph Neural Network Outputs Under Weak-Signal Uncertainty
+   OA 2026-12-17 https://doi.org/10.5281/zenodo.25340176 | Poisson limits, extension and obstruction for lifts modulo prime squares
+   OA 2026-12-16 https://doi.org/10.5281/zenodo.25262838 | A uniform product criterion for weighted affine correlations of multiplicative functions
+   OA 2026-12-14 https://doi.org/10.5281/zenodo.25212955 | A product criterion for ordinary correlations of multiplicative functions
+   OA 2026-12-14 https://doi.org/10.48550/arxiv.2612.21322 | Cumulative resonances of the almost Mathieu operators
+   OA 2026-12-12 https://doi.org/10.64898/2026.12.10.772876 | Accessible and inaccessible routes to tipping evasion on dispersal networks
+## "1175" AND (Erdős OR Erdos)
+ DataCite 10
+   2026-12-01 10.5281/zenodo.24731820 | Erdős Problem 1175 Holds With λ=κ at Singular Strong Limits Under Lexicographic Rank Restrictions: Erdős Problem 1175 at singular strong limits: a sim | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731821 | Erdős Problem 1175 Holds With λ=κ at Singular Strong Limits Under Lexicographic Rank Restrictions: Erdős Problem 1175 at singular strong limits: a sim | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731692 | Erdős Problem 1175 Holds Under Decreasing-Clique Rank, Vertex Overlap, and Beth Bounds: Erdős Problem 1175: Triangle-Free Subgraphs from Local Clique- | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731693 | Erdős Problem 1175 Holds Under Decreasing-Clique Rank, Vertex Overlap, and Beth Bounds: Erdős Problem 1175: Triangle-Free Subgraphs from Local Clique- | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731672 | Erdős Problem 1175 Holds With μ(κ)=κ Under the Stated Completion and Rank Bounds: Erdős Problem 1175: Triangle-free subgraphs under sparse clique comp | Yu, Yi
+   2026-12-01 10.5281/zenodo.24731673 | Erdős Problem 1175 Holds With μ(κ)=κ Under the Stated Completion and Rank Bounds: Erdős Problem 1175: Triangle-free subgraphs under sparse clique comp | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715715 | Erdős Problem 1175: Small Bounded-Rank Families Admit Simultaneous Triangle-Free Extraction at Singular Strong Limits: Erdős Problem 1175: Simultaneou | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715714 | Erdős Problem 1175: Small Bounded-Rank Families Admit Simultaneous Triangle-Free Extraction at Singular Strong Limits: Erdős Problem 1175: Simultaneou | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715711 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715710 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   OA 2026-12-25 https://doi.org/10.5281/zenodo.25616351 | Discrepancy of Complete Flags for Subsets and Cyclic Arcs in GF(q^k)^×: Projective Collapse, Zero-Discrepancy Horizons, and Hamilton Apportionment
+   OA 2026-12-24 https://doi.org/10.21203/rs.3.rs-12138679/v1 | Evolutionary diversification of the repetitive proline-rich protein family in Poales: phylogenetic classification, repeat architecture, and transcript
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25580053 | Discrepancy of Complete Flags for Subsets and Cyclic Arcs in GF(2^k)×
+   OA 2026-12-22 https://doi.org/10.48550/arxiv.2612.36759 | The solution to Ul'yanov's problem on rearrangements of Fourier series
+   OA 2026-12-19 https://doi.org/10.3390/e28121421 | Belief Entropy-Guided Selective Fusion for Evidential Network Reconstruction
+   OA 2026-12-19 https://doi.org/10.5281/zenodo.25408223 | Explicit Finite-Degree Bounds for the Strong Chromatic Index of General and Bipartite Graphs
+   OA 2026-12-18 https://doi.org/10.3390/e28121414 | Structural Post-Shrinkage for Regularized Graph Neural Network Outputs Under Weak-Signal Uncertainty
+   OA 2026-12-17 https://doi.org/10.5281/zenodo.25340176 | Poisson limits, extension and obstruction for lifts modulo prime squares
+   OA 2026-12-16 https://doi.org/10.5281/zenodo.25262838 | A uniform product criterion for weighted affine correlations of multiplicative functions
+   OA 2026-12-15 https://doi.org/10.5281/zenodo.25257984 | Ordinary correlations of multiplicative functions on Beatty sequences
+## triangle-free subgraph uncountable chromatic number
+ DataCite 8
+   2026-12-01 10.5281/zenodo.24731692 | Erdős Problem 1175 Holds Under Decreasing-Clique Rank, Vertex Overlap, and Beth Bounds: Erdős Problem 1175: Triangle-Free Subgraphs from Local Clique- | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715711 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715710 | Erdős Problem 1175: μ=κ Suffices Under Singularity, Beth-Closure, and Clique-Rank Conditions: Erdős Problem 1175: A Bounded Clique-Rank Result at Sing | Yu, Yi
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25569895 | Curvature Is All You Need, Subject (Possibly) to the Law of Continuity
+   OA 2026-12-17 https://doi.org/10.21711/217504322026/em43 | An illustrated introduction to the coarse topology of lamplighters
+   OA 2026-12-10 https://doi.org/10.5281/zenodo.25042546 | Zero-Error Sub-2 Fractional Tuza Inequalities: Planar and Surface Graphs (χ ≥ 0), Bounded-Book Graphs (B3, B4, B5-Free), Ramsey Claw-Free Graphs, and 
+   OA 2026-12-07 https://doi.org/10.48550/arxiv.2612.11673 | Measures on Classes of Graphs I: Henson Graphs and Their Complements
+   OA 2026-12-03 https://doi.org/10.5281/zenodo.24765618 | Erdős–Hajnal Problem 595: The Designated-Triangle Ramsey Property Forces an Uncountably Chromatic Link: Erdős–Hajnal Problem 595: Common-Apex and Coun
+   OA 2026-12-03 https://doi.org/10.5281/zenodo.24765529 | Erdős Problem 595 Counterexamples Require at Least One of Two Induced Complete Tripartite Shapes: Erdős Problem 595: A Two-Scale Box Criterion for Cou
+   OA 2026-12-02 https://doi.org/10.5281/zenodo.24762560 | Partial Results on Erdős Problems, Part I: 98 Special Cases and Bounds (Problems 5–241)
+   OA 2026-12-02 https://doi.org/10.48550/arxiv.2612.11815 | Weak choice and diameter thresholds for minimal subcovers in real trees
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24731557 | Erdős Problem 1174(i): Witnesses Up to 𝔠^(+ω) Have Staircase-Rich Spanning Witnesses: Erdős Problem 1174(i) (Problem 595): A Staircase Decomposition u
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24731599 | Erdős Problem 1174(i): Graphs up to λ_ω Admit a Level Decomposition: Erdős Problem 1174(i): a chromatic decomposition through λ_ω
+## subgraphs of prescribed chromatic number infinite graph
+ DataCite 0
+   OA 2026-12-25 https://doi.org/10.5281/zenodo.25633340 | Universal and Local C*-Algebras of Quantum Events: An Equational and Classification Survey
+   OA 2026-12-25 https://doi.org/10.5281/zenodo.25633586 | Noncommutative Graphs, Projection Contexts and Quantum Information: Structural Theory, Classification and Coding Invariants
+   OA 2026-12-24 https://doi.org/10.5281/zenodo.25595060 | Double-Critical Edge Graphs: Two Conjectures Disproved
+   OA 2026-12-24 https://doi.org/10.48550/arxiv.2612.40211 | On the coarse Hadwiger conjecture and Scott's conjecture
+   OA 2026-12-24 https://doi.org/10.48550/arxiv.2612.40510 | Forbidden pairs for nowhere-zero $3$-flows in $3$-edge-connected graphs
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25567529 | When do balls determine the colouring of a sparse random graph power?
+   OA 2026-12-23 https://doi.org/10.48550/arxiv.2612.39609 | Minimal counterexamples to the Everett--Reed and Hougardy conjectures
+   OA 2026-12-23 https://doi.org/10.48550/arxiv.2612.39532 | Zero-freeness and Approximate Counting for Potts Antiferromagnets on Sparse Erdős-Rényi Random Graphs under Condensation
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25569895 | Curvature Is All You Need, Subject (Possibly) to the Law of Continuity
+   OA 2026-12-23 https://doi.org/10.48550/arxiv.2612.39457 | Simple Quotients and Spanning-Tree Enumeration in [k]-Roman Domination of Toroidal Grids
+## "chromatic number" AND "aleph_1" AND subgraph
+ DataCite 7
+   2026-12-01 10.5281/zenodo.24730731 | Erdős Problem 111 Holds for Uncountably Chromatic Cayley Graphs with Conjugation-Invariant Generating Sets: Erdős Problem 111: An nlog n Lower Bound f | Yu, Yi
+   2026-12-01 10.5281/zenodo.24730732 | Erdős Problem 111 Holds for Uncountably Chromatic Cayley Graphs with Conjugation-Invariant Generating Sets: Erdős Problem 111: An nlog n Lower Bound f | Yu, Yi
+   2026-12-01 10.5281/zenodo.24730703 | Erdős Problem #111 Holds for Cayley Graphs of Groups With Countable-Index Amenable Subgroups: Erdős Problem #111: Superlinear Bounds for Amenable Cayl | Yu, Yi
+   2026-12-01 10.5281/zenodo.24730704 | Erdős Problem #111 Holds for Cayley Graphs of Groups With Countable-Index Amenable Subgroups: Erdős Problem #111: Superlinear Bounds for Amenable Cayl | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715360 | Erdős Problem 111 Holds for Abelian Cayley Graphs: Erdős Problem 111: An nlog n Lower Bound for Abelian Cayley Graphs | Yu, Yi
+   2026-12-01 10.5281/zenodo.24715359 | Erdős Problem 111 Holds for Abelian Cayley Graphs: Erdős Problem 111: An nlog n Lower Bound for Abelian Cayley Graphs | Yu, Yi
+   2022-03-19 10.48550/arxiv.math/0212064 | Finite subgraphs of uncountably chromatic graphs | Komjáth, Péter, Shelah, Saharon
+   OA 2026-12-03 https://doi.org/10.5281/zenodo.24766676 | Erdős Problem #75: Branching Tests Characterize Induced Type Graphs With Chromatic Number Above λ: A Branching Criterion for Induced Type Graphs at Su
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24730703 | Erdős Problem #111 Holds for Cayley Graphs of Groups With Countable-Index Amenable Subgroups: Erdős Problem #111: Superlinear Bounds for Amenable Cayl
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24730731 | Erdős Problem 111 Holds for Uncountably Chromatic Cayley Graphs with Conjugation-Invariant Generating Sets: Erdős Problem 111: An nlog n Lower Bound f
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24715359 | Erdős Problem 111 Holds for Abelian Cayley Graphs: Erdős Problem 111: An nlog n Lower Bound for Abelian Cayley Graphs
+   OA 2026-11-28 https://doi.org/10.5281/zenodo.24634130 | One Half on Discrete Tracks: Tensor Spaces, Their Decompositions, and the Numbers Read Off Them
+   OA 2026-11-21 None | A counterexample to Erdős problem 1068
+   OA 2026-11-20 None | A ZFC counterexample to Taylor's conjecture on finite subgraphs
+   OA 2026-05-13 https://doi.org/10.48550/arxiv.2605.13171 | Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
+## Galvin problem chromatic numbers of subgraphs uncountable
+ DataCite 0
+   OA 2026-12-03 https://doi.org/10.5281/zenodo.24803116 | Erdős Problem 739: cf(κ) Disjoint κ-Chromatic Subgraphs Characterize Cofinal Chromatic Spectra Below Singular κ: Erdős Problem 739: Disjoint Subgraphs
+   OA 2026-12-02 https://doi.org/10.48550/arxiv.2612.11815 | Weak choice and diameter thresholds for minimal subcovers in real trees
+   OA 2026-10-01 None | On Complexity, Computation, and Graph Homomorphisms
+   OA 2026-08-23 https://doi.org/10.26204/kluedo/13420 | Beyond Borel Colourings
+   OA 2026-06-23 https://doi.org/10.48550/arxiv.2606.24882 | A Resolution of Erdős Problems 593 and 1177: Obligatory Triple Systems and Exact Spectra
+   OA 2026-05-22 https://doi.org/10.1016/j.cosrev.2025.100858 | Graphs of large girth
+## uncountably chromatic graph forcing continuum hypothesis subgraph
+ DataCite 0
+   OA 2026-12-23 https://doi.org/10.5281/zenodo.25569895 | Curvature Is All You Need, Subject (Possibly) to the Law of Continuity
+   OA 2026-12-17 https://doi.org/10.21711/217504322026/em43 | An illustrated introduction to the coarse topology of lamplighters
+   OA 2026-12-15 https://doi.org/10.5281/zenodo.25229146 | Todorčević's Open Coloring Axiom is consistent with a large continuum
+   OA 2026-12-03 https://doi.org/10.5281/zenodo.24765529 | Erdős Problem 595 Counterexamples Require at Least One of Two Induced Complete Tripartite Shapes: Erdős Problem 595: A Two-Scale Box Criterion for Cou
+   OA 2026-12-02 https://doi.org/10.5281/zenodo.24762560 | Partial Results on Erdős Problems, Part I: 98 Special Cases and Bounds (Problems 5–241)
+   OA 2026-12-01 https://doi.org/10.5281/zenodo.24732894 | Erdős Problem 595: Counterexamples Contain an Induced K(n,n,𝔠⁺) for Every Finite n ≥ 2: Erdős Problem 595: A Necessary Complete Tripartite Subgraph in
+   OA 2026-08-25 https://doi.org/10.48550/arxiv.2608.24190 | Compactness phenomena in HOD and the Optimality of Magidor's Covering theorem
+   OA 2026-01-29 https://doi.org/10.48550/arxiv.2601.22401 | Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems
+   OA 2025-10-31 https://doi.org/10.48550/arxiv.2510.27618 | Compactness for small cardinals in mathematics: principles, consequences, and limitations
+   OA 2025-10-04 https://doi.org/10.1142/s0219061325500217 | Countable Ramsey

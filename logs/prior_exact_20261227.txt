@@ -1,0 +1,37 @@
+## chromatic interpolation graphs
+ DataCite 26
+   2026-12-19 10.5281/zenodo.25425499 | Can Every History of Rooms Be Drawn in One Plane? Three Studies in Planar Realizability | Tibola, Ben F.T.
+   2026-12-19 10.5281/zenodo.25421856 | Can Every History of Rooms Be Drawn in One Plane? Three Studies in Planar Realizability | Tibola, Ben F.T.
+   2026-12-19 10.5281/zenodo.25421857 | Can Every History of Rooms Be Drawn in One Plane? Three Studies in Planar Realizability | Tibola, Ben F.T.
+   2026-12-15 10.5281/zenodo.25260609 | Chromatic Zeros Below 3.84(Delta - 1), Degree Four Below 10, and Sharp Zero-Free Regions by Phase-Fixed Complex Box Induction | Correia, Tomás
+   2026-12-15 10.5281/zenodo.25246250 | Chromatic Zeros Below 3.84(Delta - 1), Degree Four Below 10, and Sharp Zero-Free Regions by Phase-Fixed Complex Box Induction | Correia, Tomás
+   2026-12-13 10.5281/zenodo.25145380 | List edge coloring of linear hypergraphs with an additive cube-root error | Peng, Qian, Wu, Peiwei
+   2026-12-12 10.5281/zenodo.25124034 | List edge coloring of linear hypergraphs with an additive cube-root error | Peng, Qian, Wu, Peiwei
+   2026-12-12 10.5281/zenodo.25124035 | List edge coloring of linear hypergraphs with an additive cube-root error | Peng, Qian, Wu, Peiwei
+   2026-12-01 10.5281/zenodo.24731746 | Sharp p-Energy Lower Bounds for Vector Chromatic Numbers: Universal SRG Krein 3/2 Theorem, Exact Finite-Dimension Barriers (p_c(3)=3/2, p_c(inf)=2), R | Eriksson, Lluis
+   2026-12-01 10.5281/zenodo.24731747 | Sharp p-Energy Lower Bounds for Vector Chromatic Numbers: Universal SRG Krein 3/2 Theorem, Exact Finite-Dimension Barriers (p_c(3)=3/2, p_c(inf)=2), R | Eriksson, Lluis
+   2026-12-01 10.5281/zenodo.24731658 | Universal Star-Clique Chromatic Galois Realization: Closing Morgan's Problem 2, All Finite Abelian Groups, Z/7Z, Z/8Z, Q_8, A_4, Non-Solvable A_5, and | Eriksson, Lluis
+   2026-12-01 10.5281/zenodo.24731657 | Universal Star-Clique Chromatic Galois Realization: Closing Morgan's Problem 2, All Finite Abelian Groups, Z/7Z, Z/8Z, Q_8, A_4, Non-Solvable A_5, and | Eriksson, Lluis
+   2026-11-30 10.48550/arxiv.2611.37757 | An Alon-Tarsi analogue of Ohba's Theorem | Sikora, Witold
+   2026-11-28 10.5281/zenodo.24628697 | Circular-arc graphs are chromatic-choosable: a Lean 4 proof of Tao's Theorem 1.1 | Kao, Ming-Chih
+   2026-11-28 10.5281/zenodo.24628619 | Circular-arc graphs are chromatic-choosable: a Lean 4 proof of Tao's Theorem 1.1 | Kao, Ming-Chih
+   2026-11-28 10.5281/zenodo.24628620 | Circular-arc graphs are chromatic-choosable: a Lean 4 proof of Tao's Theorem 1.1 | Kao, Ming-Chih
+   2026-06-28 10.5281/zenodo.20985999 | (1).The Solution of 170 Unanswered Puzzles Across All Branches of Pure and Applied Mathematics via the 1155-Dimensional Tensor Mechanics of the Hamzah | HAMZAH, SEYED RASOUL
+   2026-04-15 10.5281/zenodo.19595381 | (1).The Solution of 170 Unanswered Puzzles Across All Branches of Pure and Applied Mathematics via the 1155-Dimensional Tensor Mechanics of the Hamzah | HAMZAH, SEYED RASOUL
+   2026-04-15 10.5281/zenodo.19595380 | (1).The Solution of 170 Unanswered Puzzles Across All Branches of Pure and Applied Mathematics via the 1155-Dimensional Tensor Mechanics of the Hamzah | HAMZAH, SEYED RASOUL
+   2024-06-10 10.60692/1q327-5c617 | The Diachromatic Number of Digraphs | Gabriela Araujo‐Pardo, Juan José Montellano‐Ballesteros, Mik
+   2024-06-10 10.60692/ewy3k-zrs75 | The Diachromatic Number of Digraphs | Gabriela Araujo‐Pardo, Juan José Montellano‐Ballesteros, Mik
+   2022-03-11 10.48550/arxiv.1209.3236 | A note on "Folding wheels and fans." | Kloks, Ton, Wang, Yue-Li
+   2022-03-03 10.48550/arxiv.1712.00495 | The diachromatic number of digraphs | Araujo-Pardo, Gabriela, Montellano-Ballesteros, Juan José, O
+   2022-03-01 10.48550/arxiv.1812.09691 | Lower bounds on the chromatic number of random graphs | Ayre, Peter, Coja-Oghlan, Amin, Greenhill, Catherine
+   2022-03-01 10.48550/arxiv.1810.12375 | Unavoidable chromatic patterns in 2-colorings of the complete graph | Caro, Yair, Hansberg, Adriana, Montejano, Amanda
+ OpenAlex error HTTP Error 429: Too Many Requests
+## Galvin interpolation chromatic number continuum hypothesis
+ DataCite 0
+ OpenAlex error HTTP Error 429: Too Many Requests
+## "no subgraph" AND "chromatic number" AND "continuum hypothesis"
+ DataCite 0
+ OpenAlex error HTTP Error 429: Too Many Requests
+## Komjáth consistency infinite graphs CH aleph_2 chromatic
+ DataCite 0
+ OpenAlex error HTTP Error 429: Too Many Requests

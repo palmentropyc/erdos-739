@@ -1,0 +1,31 @@
+## Erdős Problem 739
+ DataCite 6
+   2026-12-03 10.5281/zenodo.24803116 | Erdős Problem 739: cf(κ) Disjoint κ-Chromatic Subgraphs Characterize Cofinal Chromatic Spectra Below Singular κ: Erdős Problem 739: Disjoint Subgraphs | Yu, Yi
+   2026-12-03 10.5281/zenodo.24803117 | Erdős Problem 739: cf(κ) Disjoint κ-Chromatic Subgraphs Characterize Cofinal Chromatic Spectra Below Singular κ: Erdős Problem 739: Disjoint Subgraphs | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733752 | Galvin's Question Holds Under GCH for Singular n and m = n⁺: Galvin's Chromatic Subgraph Problem (Erdős Problem 739): Disjoint Witnesses for Singular  | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733751 | Galvin's Question Holds Under GCH for Singular n and m = n⁺: Galvin's Chromatic Subgraph Problem (Erdős Problem 739): Disjoint Witnesses for Singular  | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733674 | Erdős Problem 739: Certain Shift Graphs Contain Subgraphs of Chromatic Number cf(μ): Erdős Problem 739: Edge Deletion in Shift Graphs at Singular Cofi | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733675 | Erdős Problem 739: Certain Shift Graphs Contain Subgraphs of Chromatic Number cf(μ): Erdős Problem 739: Edge Deletion in Shift Graphs at Singular Cofi | Yu, Yi
+ OpenAlex error HTTP Error 429: Too Many Requests
+## "739" AND (Erdős OR Erdos)
+ DataCite 9
+   2026-12-25 10.5281/zenodo.25621626 | The window constant of Erdős and Surányi grows at least logarithmically | Hernandez, Juan
+   2026-12-12 10.5281/zenodo.25115329 | The window constant of Erdős and Surányi grows at least logarithmically | Hernandez, Juan
+   2026-12-03 10.5281/zenodo.24803116 | Erdős Problem 739: cf(κ) Disjoint κ-Chromatic Subgraphs Characterize Cofinal Chromatic Spectra Below Singular κ: Erdős Problem 739: Disjoint Subgraphs | Yu, Yi
+   2026-12-03 10.5281/zenodo.24803117 | Erdős Problem 739: cf(κ) Disjoint κ-Chromatic Subgraphs Characterize Cofinal Chromatic Spectra Below Singular κ: Erdős Problem 739: Disjoint Subgraphs | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733752 | Galvin's Question Holds Under GCH for Singular n and m = n⁺: Galvin's Chromatic Subgraph Problem (Erdős Problem 739): Disjoint Witnesses for Singular  | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733751 | Galvin's Question Holds Under GCH for Singular n and m = n⁺: Galvin's Chromatic Subgraph Problem (Erdős Problem 739): Disjoint Witnesses for Singular  | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733674 | Erdős Problem 739: Certain Shift Graphs Contain Subgraphs of Chromatic Number cf(μ): Erdős Problem 739: Edge Deletion in Shift Graphs at Singular Cofi | Yu, Yi
+   2026-12-01 10.5281/zenodo.24733675 | Erdős Problem 739: Certain Shift Graphs Contain Subgraphs of Chromatic Number cf(μ): Erdős Problem 739: Edge Deletion in Shift Graphs at Singular Cofi | Yu, Yi
+   2025-05-25 10.15468/dl.248pgn | Occurrence Download | GBIF.Org User
+ OpenAlex error HTTP Error 429: Too Many Requests
+## chromatic spectra of subgraphs infinite graphs
+ DataCite 1
+   2026-08-26 10.48550/arxiv.2608.24623 | Homomorphism and VC-dimension thresholds: spectra and separations | Gishboliner, Lior, Huang, Xinqi, Liu, Hong
+ OpenAlex error HTTP Error 429: Too Many Requests
+## aleph_2-chromatic graph no aleph_1-chromatic subgraph
+ DataCite 0
+ OpenAlex error HTTP Error 429: Too Many Requests
+## Galvin chromatic number subgraph consistency GCH
+ DataCite 0
+ OpenAlex error HTTP Error 429: Too Many Requests

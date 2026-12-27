@@ -1,0 +1,15 @@
+## OpenAlex chromatic interpolation infinite graphs
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+## OpenAlex Galvin chromatic numbers of subgraphs continuum hypothesis
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+## OpenAlex uncountably chromatic graph consistency subgraph chromatic number aleph
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
+  retry HTTP Error 429: Too Many Requests
