@@ -63,7 +63,7 @@ Not done: omega colours with uncountable conditions (kappa=aleph_1, lambda>2^{al
 ## After the referee report (27 Dec 2026, 13:35)
 - A separate referee agent checked the proof line by line and found no gap. Corrections applied: Larson's sentence on Baumgartner's model, credit to Baumgartner for the method, the scope of the review of rrzjvv, list of unread sources.
 - To be filed under 739 only. 1175 is a remark.
-- The 2011 survey (doi 10.1016/j.disc.2010.11.004) was downloaded by Daniel Seijo and read in full by the coordinating session on 27 Dec 2026, 14:25: it does not mention CH in connection with Galvin's question.
+- The 2011 survey (doi 10.1016/j.disc.2010.11.004) was downloaded by Daniel Seijo and read in full by the coordinating session on 27 Dec 2026: it does not mention CH in connection with Galvin's question.
 - The exposition of Fuchino, Ottenbreit and Sakai (section 4), Larson's section 3.13 and the statements of Sh:303 were opened by the referee agent and again by the coordinating session. Sh:347 was read by the writing session and the referee.
 - OpenAlex: the lists of works citing Komjáth 1988 (13) and Baumgartner 1984 (15) were read by title only; no title suggests a version with CH. Text queries kept returning HTTP 429.
-- GitHub, 27 Dec 2026, 14:30 (ghprior.sh 739): opened lefttosolve2/open-math-agents (Lean proof of Galvin's theorem for induced subgraphs), oneski/left-to-solve-dossiers (its dossier) and rjwalters/lean-genius (Komjáth's theorem taken as an axiom, GCH case marked open). None treats CH for arbitrary subgraphs.
+- GitHub, 27 Dec 2026 (ghprior.sh 739): opened lefttosolve2/open-math-agents (Lean proof of Galvin's theorem for induced subgraphs), oneski/left-to-solve-dossiers (its dossier) and rjwalters/lean-genius (Komjáth's theorem taken as an axiom, GCH case marked open). None treats CH for arbitrary subgraphs.
